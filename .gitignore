@@ -1,0 +1,8 @@
+node_modules/
+dist/
+eval-report.json
+eval-summary.md
+.DS_Store
+*.log
+.env
+.env.*
